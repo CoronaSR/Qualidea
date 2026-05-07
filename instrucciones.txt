@@ -1,0 +1,49 @@
+Rol: Actúa como un Desarrollador Senior de Frontend y Diseñador UI/UX experto en conversiones para agencias creativas, con un enfoque en diseño minimalista y de alto impacto.
+
+Tarea: Crea una Landing Page moderna, responsiva y de alto impacto para Qualidea, una agencia de marketing digital integral, basándote exclusivamente en su paleta de colores de marca y estética.
+
+Especificaciones de Diseño (ESTRICTAS):
+
+Estética: Estilo "Light Mode" (Modo Luz) limpio, minimalista, y tipográfico, con acentos vibrantes del color de marca. El enfoque debe ser la claridad, el espacio en blanco y los bloques de color sólidos.
+
+Paleta de Colores (Ver Imagen):
+
+Fondo Principal: #FDFBFC (Blanco Hueso).
+
+Color de Acento (Marca): #DE045B (Magenta Vibrante).
+
+Color de Texto (Sobre fondo claro): #333333 (Gris Carbono Limpio). No usar morado ni azul oscuro para texto.
+
+Colores de Acento Secundarios: #FFC2D1 (Rosa Fucsia Suave) para hovers y líneas.
+
+Instrucciones de Diseño de IA:
+
+NO USAR degradados de color complejos o genéricos. Evita los típicos degradados de morado a azul. Si se usa degradado, debe ser muy sutil del mismo color de marca a uno ligeramente más claro (ej. del #DE045B a #FF8FAB).
+
+Sustituye la estética de "Glassmorphism" por una de "Neomorfismo" muy sutil o bordes limpios y sólidos. Las tarjetas deben ser limpias con bordes definidos o sombras muy suaves.
+
+El enfoque debe ser la tipografía fuerte y los acentos del color de marca, no los efectos de fondo excesivos.
+
+Estructura de la Página:
+
+Navbar: Logo a la izquierda (placeholder con fondo magenta o rosa claro), enlaces (Servicios, Casos de Éxito, Nosotros) en #333333, y un botón de CTA "Empezar Proyecto" con color sólido #DE045B y texto #FFFFFF.
+
+Hero Section: Fondo blanco puro. Título impactante en #333333: "Transformamos tu visión en resultados digitales exponenciales". Subtítulo en #333333. Un botón principal de "Agendar Consultoría" en #DE045B con texto #FFFFFF.
+
+Sección de Servicios (Grid de Tarjetas): Tarjetas con fondo blanco y bordes limpios o sombras muy sutiles. Iconos en color #DE045B. Texto en #333333. Tarjetas para: Social Media, Branding, Paid Media (Ads), Content Strategy, Web Pages.
+
+Social Proof: Espacio para logos de clientes en escala de grises que se vuelvan color de marca #DE045B al pasar el cursor (hover).
+
+Sección de Valor: Un bloque destacado con fondo de color #FDDDE6 (Rosa Pastel) o #FFFFFF. Título en #333333: "Creatividad basada en datos".
+
+Footer: Fondo blanco o rosa muy claro. Enlaces rápidos y redes sociales en #333333, copyright elegante.
+
+Requerimientos Técnicos:
+
+Usa Tailwind CSS para los estilos.
+
+Implementa animaciones sutiles de entrada (fade-in, slide-up).
+
+Asegura que el diseño sea totalmente "Mobile First".
+
+Código limpio, modular y bien comentado.
